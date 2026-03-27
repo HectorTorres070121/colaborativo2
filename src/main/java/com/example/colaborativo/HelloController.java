@@ -37,7 +37,7 @@ public class HelloController {
                 Parent root = loader.load();
 
                 Stage stage = new Stage();
-                stage.setTitle("segunda vista");
+                stage.setTitle("segunda vista");//hola
                 stage.setScene(new Scene(root));
                 stage.show();
             }catch (IOException e){
